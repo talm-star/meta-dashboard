@@ -1,0 +1,919 @@
+{
+  "totalVideoSpend": 3737397,
+  "overview": {
+    "Internal": {
+      "spend": 873519,
+      "spendPct": 23.37238992807026,
+      "roas": 183.49217361041948,
+      "leads": 7589,
+      "cpl": 115.10330741863223,
+      "lss": 1500,
+      "costPerLss": 582.346
+    },
+    "Gum&Gum MA": {
+      "spend": 776151,
+      "spendPct": 20.767154252010155,
+      "roas": 171.41471182798193,
+      "leads": 5441,
+      "cpl": 142.64859400845432,
+      "lss": 1066,
+      "costPerLss": 728.0966228893058
+    },
+    "Gum&Gum UGC": {
+      "spend": 767333,
+      "spendPct": 20.531214639493744,
+      "roas": 170.90102993094263,
+      "leads": 7149,
+      "cpl": 107.33431249125752,
+      "lss": 1095,
+      "costPerLss": 700.7607305936073
+    },
+    "Billo": {
+      "spend": 1320394,
+      "spendPct": 35.32924118042584,
+      "roas": 161.7263483475387,
+      "leads": 10262,
+      "cpl": 128.66829078152406,
+      "lss": 2086,
+      "costPerLss": 632.9789069990412
+    }
+  },
+  "totalVideoSpend2025": 1924018,
+  "overview2025": {
+    "Internal": {
+      "spend": 310606,
+      "spendPct": 16.14361196205025,
+      "roas": 197.67518979028094,
+      "leads": 2533,
+      "cpl": 122.6237662850375,
+      "lss": 603,
+      "costPerLss": 515.1011608623548
+    },
+    "Gum&Gum MA": {
+      "spend": 379365,
+      "spendPct": 19.71733112683977,
+      "roas": 173.40555928986595,
+      "leads": 2813,
+      "cpl": 134.8613579808034,
+      "lss": 602,
+      "costPerLss": 630.1744186046511
+    },
+    "Gum&Gum UGC": {
+      "spend": 515658,
+      "spendPct": 26.801100613403822,
+      "roas": 201.79130353839173,
+      "leads": 4356,
+      "cpl": 118.37878787878788,
+      "lss": 897,
+      "costPerLss": 574.8695652173913
+    },
+    "Billo": {
+      "spend": 718389,
+      "spendPct": 37.33795629770616,
+      "roas": 176.11837040934645,
+      "leads": 5720,
+      "cpl": 125.59248251748252,
+      "lss": 1196,
+      "costPerLss": 600.6596989966555
+    }
+  },
+  "slides": {
+    "internal": [
+      {
+        "name": "Jeff — Looking",
+        "spend": 709153,
+        "spendPct": 18.974516220781467,
+        "roas": 179.83679121430777,
+        "leads": 6314,
+        "cpl": 112.31438074121002,
+        "lss": 1209,
+        "costPerLss": 586.5616211745244
+      },
+      {
+        "name": "Jeff — Expenses / Less Stress",
+        "spend": 23038,
+        "spendPct": 0.6164183253745856,
+        "roas": 191.7484156610817,
+        "leads": 219,
+        "cpl": 105.19634703196347,
+        "lss": 56,
+        "costPerLss": 411.39285714285717
+      },
+      {
+        "name": "Kellyn — Looking",
+        "spend": 42721,
+        "spendPct": 1.14306829057764,
+        "roas": 203.98632990800775,
+        "leads": 333,
+        "cpl": 128.2912912912913,
+        "lss": 69,
+        "costPerLss": 619.1449275362319
+      },
+      {
+        "name": "Kellyn — Tips",
+        "spend": 41295,
+        "spendPct": 1.1049133929309622,
+        "roas": 133.77890785809421,
+        "leads": 307,
+        "cpl": 134.5114006514658,
+        "lss": 66,
+        "costPerLss": 625.6818181818181
+      },
+      {
+        "name": "Kellyn — Divorce is Stressful",
+        "spend": 57312,
+        "spendPct": 1.5334736984056014,
+        "roas": 245.94674762702402,
+        "leads": 416,
+        "cpl": 137.76923076923077,
+        "lss": 100,
+        "costPerLss": 573.12
+      }
+    ],
+    "ggMA": [
+      {
+        "name": "Jeff — Pro Tip",
+        "spend": 132699,
+        "spendPct": 3.550572764948438,
+        "roas": 174.10455240808145,
+        "leads": 843,
+        "cpl": 157.41281138790035,
+        "lss": 137,
+        "costPerLss": 968.6058394160584
+      },
+      {
+        "name": "Jeff — Divorce is Hard",
+        "spend": 2888,
+        "spendPct": 0.07727303254109745,
+        "roas": 152.35457063711914,
+        "leads": 22,
+        "cpl": 131.27272727272728,
+        "lss": 2,
+        "costPerLss": 1444
+      },
+      {
+        "name": "Jeff — Divorce Lawyer React",
+        "spend": 326,
+        "spendPct": 0.00872264841011003,
+        "roas": 0,
+        "leads": 2,
+        "cpl": 163,
+        "lss": 0,
+        "costPerLss": 0
+      },
+      {
+        "name": "Jeff — Difference",
+        "spend": 4940,
+        "spendPct": 0.13217755566240352,
+        "roas": 149.29149797570852,
+        "leads": 30,
+        "cpl": 164.66666666666666,
+        "lss": 4,
+        "costPerLss": 1235
+      },
+      {
+        "name": "Jeff — Other",
+        "spend": 1892,
+        "spendPct": 0.05062346868689626,
+        "roas": 0,
+        "leads": 10,
+        "cpl": 189.2,
+        "lss": 2,
+        "costPerLss": 946
+      },
+      {
+        "name": "Kellyn — Looking for Lawyer",
+        "spend": 60332,
+        "spendPct": 1.6142786008550871,
+        "roas": 177.6072399390042,
+        "leads": 447,
+        "cpl": 134.97091722595079,
+        "lss": 79,
+        "costPerLss": 763.6962025316456
+      },
+      {
+        "name": "Kellyn — Pro Tip",
+        "spend": 22090,
+        "spendPct": 0.5910530778507073,
+        "roas": 119.66953372566773,
+        "leads": 132,
+        "cpl": 167.34848484848484,
+        "lss": 26,
+        "costPerLss": 849.6153846153846
+      },
+      {
+        "name": "Kellyn — People Need / Important",
+        "spend": 16030,
+        "spendPct": 0.428908141147435,
+        "roas": 148.93325015595758,
+        "leads": 68,
+        "cpl": 235.73529411764707,
+        "lss": 11,
+        "costPerLss": 1457.2727272727273
+      },
+      {
+        "name": "Kellyn — Emotional",
+        "spend": 138527,
+        "spendPct": 3.706510172721817,
+        "roas": 139.3374576797303,
+        "leads": 1004,
+        "cpl": 137.97509960159363,
+        "lss": 188,
+        "costPerLss": 736.8457446808511
+      },
+      {
+        "name": "Lowen",
+        "spend": 371074,
+        "spendPct": 9.928674957463711,
+        "roas": 188.53436241827774,
+        "leads": 2728,
+        "cpl": 136.0241935483871,
+        "lss": 582,
+        "costPerLss": 637.5841924398626
+      },
+      {
+        "name": "Vanessa",
+        "spend": 25353,
+        "spendPct": 0.6783598317224528,
+        "roas": 148.07715063306117,
+        "leads": 155,
+        "cpl": 163.56774193548387,
+        "lss": 35,
+        "costPerLss": 724.3714285714286
+      }
+    ],
+    "ggUGC": [
+      {
+        "name": "video | divorce | paperwork | checkout | ugc | rumi | car | storytime | v1 | 030625",
+        "spend": 185366,
+        "spendPct": 4.9597621018050795,
+        "roas": 188.50544328517634,
+        "leads": 1902,
+        "cpl": 97.45846477392219,
+        "lss": 325,
+        "costPerLss": 570.3569230769231
+      },
+      {
+        "name": "video | divorce | hard | bookacall  | ugc | ross | outside | emotional  | v1 | 070425",
+        "spend": 135207,
+        "spendPct": 3.617678293207813,
+        "roas": 258.6685600597602,
+        "leads": 1285,
+        "cpl": 105.2194552529183,
+        "lss": 307,
+        "costPerLss": 440.41368078175896
+      },
+      {
+        "name": "video | divorce  | take months | use marble | ugc | dani | actor | home | stroy | v3 | 020226",
+        "spend": 78015,
+        "spendPct": 2.0874153856280184,
+        "roas": 116.0417868358649,
+        "leads": 1354,
+        "cpl": 57.618168389955684,
+        "lss": 70,
+        "costPerLss": 1114.5
+      },
+      {
+        "name": "video | divorce | why am i dont divorce yet | file | ugc | ross | office | internal | v1 | 180126",
+        "spend": 77921,
+        "spendPct": 2.0849002661478027,
+        "roas": 111.25627237843456,
+        "leads": 641,
+        "cpl": 121.56162246489859,
+        "lss": 56,
+        "costPerLss": 1391.4464285714287
+      },
+      {
+        "name": "video | divorce  | biggest mistake | buildyourplan | ugc | david | gum&gum |indoor | checklist | v2 | 280225",
+        "spend": 67092,
+        "spendPct": 1.7951531507089022,
+        "roas": 180.142192809873,
+        "leads": 328,
+        "cpl": 204.5487804878049,
+        "lss": 65,
+        "costPerLss": 1032.1846153846154
+      },
+      {
+        "name": "video | ep  | waiting weeks to file | file | ugc | ross | office | none | gum&gum | v1 | 180126",
+        "spend": 24530,
+        "spendPct": 0.6563391579754573,
+        "roas": 77.94944965348553,
+        "leads": 214,
+        "cpl": 114.62616822429906,
+        "lss": 18,
+        "costPerLss": 1362.7777777777778
+      },
+      {
+        "name": "video | divorce | 70%divorce | bookacall  | ugc | gabby | black&white | podcast | v1 | 070725",
+        "spend": 20373,
+        "spendPct": 0.5451120124514468,
+        "roas": 253.8163255288863,
+        "leads": 116,
+        "cpl": 175.6293103448276,
+        "lss": 30,
+        "costPerLss": 679.1
+      },
+      {
+        "name": "video | divorce | traditional-firm | bookacall  | ugc | ross | dog | emotional  | v1 | 070425",
+        "spend": 20194,
+        "spendPct": 0.5403225828029508,
+        "roas": 205.15994849955433,
+        "leads": 148,
+        "cpl": 136.44594594594594,
+        "lss": 37,
+        "costPerLss": 545.7837837837837
+      },
+      {
+        "name": "video | ep  | why am i dont divorce yet | file | ugc | ross | office | none | gum&gum | v1 | 180126",
+        "spend": 18601,
+        "spendPct": 0.4976993345903579,
+        "roas": 138.77210902639644,
+        "leads": 203,
+        "cpl": 91.63054187192118,
+        "lss": 15,
+        "costPerLss": 1240.0666666666666
+      },
+      {
+        "name": "video | divorce | my-ex | bookacall  | ugc | gabby | banner | storytime | v1 | 070725",
+        "spend": 15533,
+        "spendPct": 0.41561011581054946,
+        "roas": 117.16989634970707,
+        "leads": 163,
+        "cpl": 95.29447852760737,
+        "lss": 27,
+        "costPerLss": 575.2962962962963
+      },
+      {
+        "name": "video | divorce | waiting weeks to file | file | ugc | ross | office | internal | v1 | 180126",
+        "spend": 14945,
+        "spendPct": 0.39987724076409326,
+        "roas": 118.60823017731683,
+        "leads": 106,
+        "cpl": 140.99056603773585,
+        "lss": 9,
+        "costPerLss": 1660.5555555555557
+      },
+      {
+        "name": "video | divorce | smooth | bookacall  | ugc | gabby | home | storytime | v1 | 070725",
+        "spend": 12116,
+        "spendPct": 0.3241828470456845,
+        "roas": 98.48134697920105,
+        "leads": 96,
+        "cpl": 126.20833333333333,
+        "lss": 18,
+        "costPerLss": 673.1111111111111
+      },
+      {
+        "name": "video | divorce | isnt-easy | bookacall  | ugc | ross | dog  | emotional  | v2 | 070425",
+        "spend": 10223,
+        "spendPct": 0.2735326217685732,
+        "roas": 280.66125403501906,
+        "leads": 93,
+        "cpl": 109.9247311827957,
+        "lss": 29,
+        "costPerLss": 352.51724137931035
+      },
+      {
+        "name": "video | divorce | paperwork | checkout | ugc | rumi | car | storytime | g&g | v1 | 030625",
+        "spend": 10006,
+        "spendPct": 0.26772644169190485,
+        "roas": 162.15270837497502,
+        "leads": 65,
+        "cpl": 153.93846153846152,
+        "lss": 16,
+        "costPerLss": 625.375
+      },
+      {
+        "name": "video | ep  | stuck in slow motion | file | ugc | ross | office | none | gum&gum | v1 | 180126",
+        "spend": 9662,
+        "spendPct": 0.25852217465792365,
+        "roas": 0,
+        "leads": 69,
+        "cpl": 140.02898550724638,
+        "lss": 4,
+        "costPerLss": 2415.5
+      },
+      {
+        "name": "video | divorce | changeyourlife | trymarble  | ugc | rumi | home | emotional  | v1 | 290525",
+        "spend": 9063,
+        "spendPct": 0.24249497711910187,
+        "roas": 225.14619883040936,
+        "leads": 26,
+        "cpl": 348.5769230769231,
+        "lss": 11,
+        "costPerLss": 823.9090909090909
+      },
+      {
+        "name": "video | divorce | stuck in slow motion | file | ugc | ross | office | internal | v1 | 180126",
+        "spend": 8847,
+        "spendPct": 0.2367155536326486,
+        "roas": 110.7720131117893,
+        "leads": 63,
+        "cpl": 140.42857142857142,
+        "lss": 5,
+        "costPerLss": 1769.4
+      },
+      {
+        "name": "video | divorce  | divorce paperwork| use marble | ugc | dani | actor | home | stroy | v2 | 020226",
+        "spend": 8358,
+        "spendPct": 0.22363158101748357,
+        "roas": 139.50705910504905,
+        "leads": 77,
+        "cpl": 108.54545454545455,
+        "lss": 4,
+        "costPerLss": 2089.5
+      },
+      {
+        "name": "video | divorce | listen-up | bookacall  | ugc | ross | home | emotional  | v1 | 070425",
+        "spend": 7343,
+        "spendPct": 0.1964736419491962,
+        "roas": 161.854827727087,
+        "leads": 30,
+        "cpl": 244.76666666666668,
+        "lss": 10,
+        "costPerLss": 734.3
+      },
+      {
+        "name": "video | divorce | decided | trymarble  | ugc | rumi | home | emotional  | v1 | 290525",
+        "spend": 5682,
+        "spendPct": 0.15203094560197913,
+        "roas": 52.798310454065465,
+        "leads": 22,
+        "cpl": 258.27272727272725,
+        "lss": 4,
+        "costPerLss": 1420.5
+      },
+      {
+        "name": "video | divorce | google | checkout | ugc | rumi | car | storytime | v1 | 030625",
+        "spend": 5641,
+        "spendPct": 0.1509339254031616,
+        "roas": 78.62081191278142,
+        "leads": 31,
+        "cpl": 181.96774193548387,
+        "lss": 10,
+        "costPerLss": 564.1
+      },
+      {
+        "name": "video | divorce | hard | trymarble  | ugc | rumi | home | emotional  | v1 | 290525",
+        "spend": 5625,
+        "spendPct": 0.15050581995972062,
+        "roas": 42.66666666666667,
+        "leads": 23,
+        "cpl": 244.56521739130434,
+        "lss": 5,
+        "costPerLss": 1125
+      },
+      {
+        "name": "video | divorce | pov | bookacall  | ugc | gabby | cleaning  | storytime | v1 | 070725",
+        "spend": 5215,
+        "spendPct": 0.13953561797154543,
+        "roas": 100.67114093959732,
+        "leads": 28,
+        "cpl": 186.25,
+        "lss": 5,
+        "costPerLss": 1043
+      }
+    ],
+    "billo": [
+      {
+        "name": "video | usps | divorce is tough | calltoday | ugc | kimberly | room-app | testimonial | v1 | 021124",
+        "spend": 98024,
+        "spendPct": 2.6227879992411833,
+        "roas": 193.8055986289072,
+        "leads": 870,
+        "cpl": 112.6712643678161,
+        "lss": 200,
+        "costPerLss": 490.12
+      },
+      {
+        "name": "video | usps-process | marriageisover | scheduleacall | ugc | juan | homeoffice-laptop | testimonial | v1 | 041224",
+        "spend": 97169,
+        "spendPct": 2.5999111146073055,
+        "roas": 192.0396422727413,
+        "leads": 737,
+        "cpl": 131.84396200814112,
+        "lss": 178,
+        "costPerLss": 545.8932584269663
+      },
+      {
+        "name": "video | divorce | divorcepapers | takeaction | ugc | stephan | outside | emotional  | v1 | 070525",
+        "spend": 84375,
+        "spendPct": 2.2575872993958095,
+        "roas": 162.9214814814815,
+        "leads": 720,
+        "cpl": 117.1875,
+        "lss": 124,
+        "costPerLss": 680.4435483870968
+      },
+      {
+        "name": "video | divorce | hard | none  | ugc | kevin | outside | price | v3 | 201125",
+        "spend": 61946,
+        "spendPct": 1.657463737462196,
+        "roas": 161.8151293061699,
+        "leads": 491,
+        "cpl": 126.16293279022403,
+        "lss": 74,
+        "costPerLss": 837.1081081081081
+      },
+      {
+        "name": "video | family lawyer | divorce is hard | bookacall | lawyer | christian | outside | informative | v3 | 040825",
+        "spend": 58661,
+        "spendPct": 1.5695683386057195,
+        "roas": 192.24356898109477,
+        "leads": 622,
+        "cpl": 94.31028938906752,
+        "lss": 91,
+        "costPerLss": 644.6263736263736
+      },
+      {
+        "name": "video_divorce_causinig_stress_v2_feb24",
+        "spend": 58088,
+        "spendPct": 1.5542368124124892,
+        "roas": 96.47087178074646,
+        "leads": 456,
+        "cpl": 127.3859649122807,
+        "lss": 83,
+        "costPerLss": 699.855421686747
+      },
+      {
+        "name": "video_august24_price_bar_blue_screen1",
+        "spend": 55943,
+        "spendPct": 1.4968439264011824,
+        "roas": 168.7145844877822,
+        "leads": 459,
+        "cpl": 121.880174291939,
+        "lss": 95,
+        "costPerLss": 588.8736842105263
+      },
+      {
+        "name": "video_billo_august24_juan_divorce",
+        "spend": 53629,
+        "spendPct": 1.4349291766435301,
+        "roas": 147.95539726640436,
+        "leads": 532,
+        "cpl": 100.80639097744361,
+        "lss": 111,
+        "costPerLss": 483.14414414414415
+      },
+      {
+        "name": "video | holiday | need | getstarted | ugc | lakela | real life | testimonial | v1 | 211224",
+        "spend": 47819,
+        "spendPct": 1.2794733874940232,
+        "roas": 214.86229323072422,
+        "leads": 303,
+        "cpl": 157.81848184818483,
+        "lss": 92,
+        "costPerLss": 519.7717391304348
+      },
+      {
+        "name": "video | divorce | is hard | bookacall | ugc | kelly | home | informative | v4 | 230925",
+        "spend": 46093,
+        "spendPct": 1.2332915127828272,
+        "roas": 213.05838196689302,
+        "leads": 384,
+        "cpl": 120.03385416666667,
+        "lss": 71,
+        "costPerLss": 649.1971830985915
+      },
+      {
+        "name": "video | divorce | hard | bookacall  | ugc | jasmine | makeup | emotional  | v2 | 200725",
+        "spend": 45634,
+        "spendPct": 1.221010237874114,
+        "roas": 183.55392908796074,
+        "leads": 386,
+        "cpl": 118.22279792746114,
+        "lss": 82,
+        "costPerLss": 556.5121951219512
+      },
+      {
+        "name": "video | usps | update | none | ugc | andy | none | testimonial | v1 | 041224",
+        "spend": 43113,
+        "spendPct": 1.153556873941944,
+        "roas": 117.10157029202328,
+        "leads": 316,
+        "cpl": 136.43354430379748,
+        "lss": 65,
+        "costPerLss": 663.276923076923
+      },
+      {
+        "name": "video | holiday | overwhelmed | getstarted | ugc | kelly | real life | testimonial | v1 | 211224",
+        "spend": 42998,
+        "spendPct": 1.150479866067212,
+        "roas": 146.24633703893204,
+        "leads": 308,
+        "cpl": 139.6038961038961,
+        "lss": 72,
+        "costPerLss": 597.1944444444445
+      },
+      {
+        "name": "video | divorce | divorce is tough | calltoday | ugc | kimberly | room-app | gum&gum | v1 | 021124",
+        "spend": 36828,
+        "spendPct": 0.9853917044402829,
+        "roas": 116.05300314977734,
+        "leads": 202,
+        "cpl": 182.31683168316832,
+        "lss": 30,
+        "costPerLss": 1227.6
+      },
+      {
+        "name": "video | divorce | is hard | bookacall | ugc | kelly | home | internal | v4 | 230925",
+        "spend": 36720,
+        "spendPct": 0.9825019926970562,
+        "roas": 107.65250544662311,
+        "leads": 287,
+        "cpl": 127.94425087108014,
+        "lss": 52,
+        "costPerLss": 706.1538461538462
+      },
+      {
+        "name": "video | pricing slider | focused | getstarted | motion | none | emoji-bgblue | comparison | v1 | 021124",
+        "spend": 30302,
+        "spendPct": 0.8107781966967919,
+        "roas": 141.4065078212659,
+        "leads": 199,
+        "cpl": 152.2713567839196,
+        "lss": 47,
+        "costPerLss": 644.7234042553191
+      },
+      {
+        "name": "video | divorce | divorcepapers | takeaction | ugc | carmen | home | emotional  | v1 | 070525",
+        "spend": 27950,
+        "spendPct": 0.7478466965109674,
+        "roas": 145.0161001788909,
+        "leads": 212,
+        "cpl": 131.83962264150944,
+        "lss": 34,
+        "costPerLss": 822.0588235294117
+      },
+      {
+        "name": "video | night scrollers | when i was | scheduleacall | ugc | sam | blur | compassionate | v1 | 210125",
+        "spend": 26406,
+        "spendPct": 0.7065345212189126,
+        "roas": 240.1120957358176,
+        "leads": 189,
+        "cpl": 139.71428571428572,
+        "lss": 50,
+        "costPerLss": 528.12
+      },
+      {
+        "name": "video | divorce | hard | none  | ugc | greg | outside | price | v3 | 210925",
+        "spend": 23807,
+        "spendPct": 0.6369941432499678,
+        "roas": 207.8758348384929,
+        "leads": 180,
+        "cpl": 132.26111111111112,
+        "lss": 37,
+        "costPerLss": 643.4324324324324
+      },
+      {
+        "name": "video_sep24_reviews_gif_orange",
+        "spend": 21259,
+        "spendPct": 0.5688183513819912,
+        "roas": 95.48896937767533,
+        "leads": 154,
+        "cpl": 138.04545454545453,
+        "lss": 24,
+        "costPerLss": 885.7916666666666
+      },
+      {
+        "name": "video | divorce | divorceisstressful | learnmore | ugc | dana | home | emotional  | v1 | 070525",
+        "spend": 21059,
+        "spendPct": 0.563467033338979,
+        "roas": 155.5107080108267,
+        "leads": 193,
+        "cpl": 109.11398963730569,
+        "lss": 40,
+        "costPerLss": 526.475
+      },
+      {
+        "name": "video | usps | divorce is tough | calltoday | ugc | kimberly | room-app | testimonial | v1 | 041224",
+        "spend": 15372,
+        "spendPct": 0.41130230478592456,
+        "roas": 275.4358574030705,
+        "leads": 117,
+        "cpl": 131.3846153846154,
+        "lss": 34,
+        "costPerLss": 452.11764705882354
+      },
+      {
+        "name": "video_divorce_causinig_stress_people_v2_feb24",
+        "spend": 14648,
+        "spendPct": 0.39193053347022005,
+        "roas": 150.9421081376297,
+        "leads": 61,
+        "cpl": 240.13114754098362,
+        "lss": 14,
+        "costPerLss": 1046.2857142857142
+      },
+      {
+        "name": "video | usps-process | stressfuldivorce | choosemarble | ugc | natosha | home-app | educational | v1 | 050924",
+        "spend": 13491,
+        "spendPct": 0.36097315859139395,
+        "roas": 288.3700244607516,
+        "leads": 130,
+        "cpl": 103.77692307692308,
+        "lss": 39,
+        "costPerLss": 345.9230769230769
+      },
+      {
+        "name": "video_june24_my_story_woman_running_lp",
+        "spend": 12926,
+        "spendPct": 0.34585568511988424,
+        "roas": 77.26288101500852,
+        "leads": 125,
+        "cpl": 103.408,
+        "lss": 13,
+        "costPerLss": 994.3076923076923
+      },
+      {
+        "name": "video | divorce | divorcepapers | checkout | ugc | april | home | emotional  | v1 | 211025",
+        "spend": 12449,
+        "spendPct": 0.33309279158729993,
+        "roas": 87.95887219857018,
+        "leads": 56,
+        "cpl": 222.30357142857142,
+        "lss": 17,
+        "costPerLss": 732.2941176470588
+      },
+      {
+        "name": "video_june24_my_story_man",
+        "spend": 11992,
+        "spendPct": 0.3208650298590169,
+        "roas": 173.5406937958639,
+        "leads": 75,
+        "cpl": 159.89333333333335,
+        "lss": 19,
+        "costPerLss": 631.1578947368421
+      },
+      {
+        "name": "video_billo_august24_mandi_divorce",
+        "spend": 11931,
+        "spendPct": 0.3192328778558981,
+        "roas": 340.03017349761126,
+        "leads": 97,
+        "cpl": 123,
+        "lss": 35,
+        "costPerLss": 340.8857142857143
+      },
+      {
+        "name": "video | pricing  | focoused  | none | price | none | price bar  | comparison  | v2 | 151024",
+        "spend": 10629,
+        "spendPct": 0.2843957973958881,
+        "roas": 191.927744848998,
+        "leads": 55,
+        "cpl": 193.25454545454545,
+        "lss": 11,
+        "costPerLss": 966.2727272727273
+      },
+      {
+        "name": "video | divorce  | pro tip | schedule a call | ugc | mckenzie | woman | home | actor | v1 | 100326",
+        "spend": 10409,
+        "spendPct": 0.2785093475485746,
+        "roas": 118.98357190892497,
+        "leads": 61,
+        "cpl": 170.63934426229508,
+        "lss": 11,
+        "costPerLss": 946.2727272727273
+      },
+      {
+        "name": "video | divorce | divorcepapers | checkout | ugc | phil  | outside | emotional  | v1 | 211025",
+        "spend": 10407,
+        "spendPct": 0.2784558343681445,
+        "roas": 112.9047756317863,
+        "leads": 79,
+        "cpl": 131.73417721518987,
+        "lss": 9,
+        "costPerLss": 1156.3333333333333
+      },
+      {
+        "name": "video | ep  | does your divorce | talk to | video | bethany | woman | none | billo | v1 | 231225",
+        "spend": 9729,
+        "spendPct": 0.2603148662023328,
+        "roas": 42.5531914893617,
+        "leads": 64,
+        "cpl": 152.015625,
+        "lss": 4,
+        "costPerLss": 2432.25
+      },
+      {
+        "name": "video_oct24_kimberly_billo.mp4",
+        "spend": 9436,
+        "spendPct": 0.25247518526931984,
+        "roas": 170.41119118270453,
+        "leads": 68,
+        "cpl": 138.76470588235293,
+        "lss": 10,
+        "costPerLss": 943.6
+      },
+      {
+        "name": "video | ep  | why am i not divorced yet | talk to | video | bethany | woman | none | billo | v1 | 231225",
+        "spend": 9426,
+        "spendPct": 0.2522076193671692,
+        "roas": 55.1665605771271,
+        "leads": 61,
+        "cpl": 154.52459016393442,
+        "lss": 4,
+        "costPerLss": 2356.5
+      },
+      {
+        "name": "video_oct24_andy_billo",
+        "spend": 9404,
+        "spendPct": 0.2516189743824378,
+        "roas": 59.54912803062526,
+        "leads": 53,
+        "cpl": 177.43396226415095,
+        "lss": 10,
+        "costPerLss": 940.4
+      },
+      {
+        "name": "video_billo_august24_natosha_divorce",
+        "spend": 8702,
+        "spendPct": 0.2328358480514647,
+        "roas": 26.200873362445414,
+        "leads": 65,
+        "cpl": 133.87692307692308,
+        "lss": 10,
+        "costPerLss": 870.2
+      },
+      {
+        "name": "video | usps-process | marriageisover | scheduleacall | ugc | juan | homeoffice-laptop | testimonial | v1 | 151024",
+        "spend": 6763,
+        "spendPct": 0.18095481962446056,
+        "roas": 218.8377938784563,
+        "leads": 70,
+        "cpl": 96.61428571428571,
+        "lss": 15,
+        "costPerLss": 450.8666666666667
+      },
+      {
+        "name": "video_june24_my_story_woman",
+        "spend": 6408,
+        "spendPct": 0.17145623009811373,
+        "roas": 249.3757802746567,
+        "leads": 57,
+        "cpl": 112.42105263157895,
+        "lss": 9,
+        "costPerLss": 712
+      },
+      {
+        "name": "video | usps-process | marriageisover | scheduleacall | ugc | mandi | homeoffice-laptop | testimonial | v1 | 151024",
+        "spend": 6357,
+        "spendPct": 0.1700916439971456,
+        "roas": 458.64401447223537,
+        "leads": 53,
+        "cpl": 119.94339622641509,
+        "lss": 21,
+        "costPerLss": 302.7142857142857
+      },
+      {
+        "name": "video | process | overwhelmed | scheduleacall | ugc | tracy | home-app | educational | v1 | 041224",
+        "spend": 6174,
+        "spendPct": 0.16519518798778937,
+        "roas": 339.97408487204405,
+        "leads": 52,
+        "cpl": 118.73076923076923,
+        "lss": 20,
+        "costPerLss": 308.7
+      },
+      {
+        "name": "video_june24_in_to_the_light",
+        "spend": 6022,
+        "spendPct": 0.16112818627510003,
+        "roas": 83.32779807372965,
+        "leads": 44,
+        "cpl": 136.86363636363637,
+        "lss": 12,
+        "costPerLss": 501.8333333333333
+      },
+      {
+        "name": "video | relaxed divorce | divorce bills | getstarted | stock | man | real life-phone | educational | v1 | 041224",
+        "spend": 5398,
+        "spendPct": 0.1444320739809017,
+        "roas": 43.201185624305296,
+        "leads": 43,
+        "cpl": 125.53488372093024,
+        "lss": 8,
+        "costPerLss": 674.75
+      },
+      {
+        "name": "video_divorce_causinig_stress_v2_feb24 - Copy",
+        "spend": 5046,
+        "spendPct": 0.13501375422520007,
+        "roas": 230.2814110186286,
+        "leads": 32,
+        "cpl": 157.6875,
+        "lss": 9,
+        "costPerLss": 560.6666666666666
+      }
+    ]
+  },
+  "debug": {
+    "totalVideoRows": 237,
+    "byGroup": {
+      "Internal": 26,
+      "Gum&Gum MA": 41,
+      "Gum&Gum UGC": 41,
+      "Billo": 129
+    }
+  }
+}
