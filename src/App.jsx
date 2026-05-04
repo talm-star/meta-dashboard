@@ -1,4 +1,5 @@
 import { useState, useEffect, useCallback, useRef } from 'react'
+import LoginScreen from './components/LoginScreen'
 import FilterBar from './components/FilterBar'
 import ComboChart from './components/ComboChart'
 import BreakdownChart from './components/BreakdownChart'
@@ -38,6 +39,10 @@ const fmt = {
 }
 
 export default function App() {
+  const [authed, setAuthed] = useState(() => sessionStorage.getItem('dashboard_auth') === '1')
+
+  if (!authed) return <LoginScreen onLogin={() => setAuthed(true)} />
+
   const loadIdRef = useRef(0)
   const [filters, setFilters] = useState({
     account: 'family', datePreset: 'last_30d',

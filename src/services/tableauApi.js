@@ -60,10 +60,22 @@ export async function getWorkbookViews(workbookId) {
 }
 
 export async function getViewData(viewId) {
-  const res = await authedFetch(`/views/${viewId}/data?maxAge=0`, { headers: { Accept: '*/*' } })
-  if (!res.ok) throw new Error(`View data fetch failed: ${res.status}`)
-  const csv = await res.text()
-  return { rows: parseCSV(csv), rawSample: csv.slice(0, 500) }
+  const res = await authedFetch(`/views/${viewId}/data?maxAge=0`, {
+    headers: { Accept: 'application/octet-stream' },
+  })
+  const body = await res.text()
+  if (!res.ok) throw new Error(`View data fetch failed: ${res.status} — ${body.slice(0, 200)}`)
+
+  const rawSample = `STATUS ${res.status} | length=${body.length} | first 400 chars: ${body.slice(0, 400)}`
+
+  // If empty or no newlines, return debug info
+  if (!body.trim() || !body.includes('\n')) {
+    return { rows: [], rawSample }
+  }
+
+  // Parse as CSV
+  const rows = parseCSV(body)
+  return { rows, rawSample }
 }
 
 function parseCSV(text) {
